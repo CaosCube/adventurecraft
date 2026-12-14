@@ -1,0 +1,13 @@
+name = "Hyper Punchy"
+filename = "HyperPunchy-v2.8.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "13086519e82092678ef150513ac55f3e72a19a68"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9364126
+project-id = 1452122

@@ -1,0 +1,13 @@
+name = "ATi Structures - Vanilla Edition"
+filename = "ATi Structures Vanilla V1.4.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c05e33ec4f5379397673855347f34fc033bfdc6a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8984303
+project-id = 1158208

@@ -1,0 +1,13 @@
+name = "Immersive Armor HUD"
+filename = "immersivearmorhud-2.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b41cc1be94118c44d1d28f90ce587043ef17580"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10148878
+project-id = 1228923

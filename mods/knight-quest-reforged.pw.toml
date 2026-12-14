@@ -1,0 +1,13 @@
+name = "Knight Quest [Reforged]"
+filename = "knightquest-neoforge-1.21.1-1.9.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4cc3375cb0191cc87a9a625508722a9b92794bb3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9490146
+project-id = 1018043

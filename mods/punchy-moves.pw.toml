@@ -1,0 +1,13 @@
+name = "Punchy! Moves"
+filename = "punchy-moves-1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10142544
+project-id = 1748527

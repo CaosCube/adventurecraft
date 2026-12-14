@@ -1,0 +1,13 @@
+name = "Punchy Starcatcher Compatibility Patch"
+filename = "Punchy Starcatcher Patch.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "96f4fc1e84f5e443b60a71ced2af0b42d7d0e6cb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8300286
+project-id = 1584323
