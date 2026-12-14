@@ -2520,6 +2520,11 @@ hash = "9bebc797056e750bbd0e5787a492073d8a6976b411d96ded19ad036707cce40e"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
 file = "mods/c2me.pw.toml"
 hash = "ad215cd8ecda2d49298edc6a4388948cdaeeb9b77cd9206f72c4f6f37d91558b"
 metafile = true
