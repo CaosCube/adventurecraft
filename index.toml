@@ -2640,7 +2640,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "f4a956b615a38e9ee0e94396456fd40b0c4d7e4538ff9e7c9a833d10804561d1"
+hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
 
 [[files]]
@@ -2650,7 +2650,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "28d0a8aebb1bf7be8b1acef07b9809e1e200f32d85164895990028857a30f18f"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -2699,7 +2699,7 @@ metafile = true
 
 [[files]]
 file = "mods/fzzy-config.pw.toml"
-hash = "0431771ba664f762587b1d876b0cd0ef4ca0751aed1a5604dfb5f4190f29d409"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
@@ -3088,7 +3088,7 @@ metafile = true
 
 [[files]]
 file = "mods/subtle-effects.pw.toml"
-hash = "868ea5ff4c616d964ddedd3a87a5449f05cce45d7294e63bb42be1e41e9d6100"
+hash = "abea1aaa824128a43a6c6769e0e006e1fad8ac3b2073a5490f932d9cabe36178"
 metafile = true
 
 [[files]]
@@ -3229,12 +3229,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
-hash = "eb84af123c6c9433ed9ee24590bc1eb8770d87395c0cd1f4a451dd21534bd6b3"
+hash = "daedf08652c8858522557eed0995da4c8ebbbd950a96282168f0ee51daeee1e7"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "2cd84eba61c3b2114bb6566a94eee20406d5e9fc4a57ef8d0e4b7fad11f25c24"
+hash = "6a489b37b949921beffb24adb91d6f572c4ee82668b7dc15b8aaedd767476aad"
 metafile = true
 
 [[files]]
@@ -3243,8 +3243,13 @@ hash = "99c7fb6556e7c3678b8b8fd90a3500ace424d33ed85f00c0eb628004c526bf5d"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-compats.pw.toml"
+hash = "d39cbdcb8907cca404a6f37e65d1f316d129fbff1fc859ad43be3434b79fa5d0"
+metafile = true
+
+[[files]]
 file = "resourcepacks/hyper-punchy.pw.toml"
-hash = "9dc93914c4639bc411ccf7fd345832fe92966064813f6bdffb5878d96e95c5a1"
+hash = "455ddd7f0d92252a08a1f8103e00ebaa70871298bbcf07588ac291e6394db7fd"
 metafile = true
 
 [[files]]

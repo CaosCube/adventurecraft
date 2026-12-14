@@ -3,11 +3,11 @@ filename = "HyperPunchy-v2.8.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "13086519e82092678ef150513ac55f3e72a19a68"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/NVBMhec4/versions/kZtBCHN5/HyperPunchy-v2.8.zip"
+hash-format = "sha512"
+hash = "b7e20bd6a046b8db7b564315c33015825c990920b75640daddfe981fceeea0a2d8ee53c8ce96a3676bf50bf657a99b22da86f1b634c91ba51db31186619ee972"
 
 [update]
-[update.curseforge]
-file-id = 9364126
-project-id = 1452122
+[update.modrinth]
+mod-id = "NVBMhec4"
+version = "kZtBCHN5"
