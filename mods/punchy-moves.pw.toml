@@ -1,13 +1,13 @@
-name = "Punchy! Moves"
+name = "punchy-moves-1.1-neoforge-1.21.1"
 filename = "punchy-moves-1.1-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a"
 
 [update]
-[update.curseforge]
-file-id = 10142544
-project-id = 1748527
+[update.modrinth]
+mod-id = "mzgtK8pY"
+version = "v5lZ9SXt"

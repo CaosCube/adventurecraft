@@ -1,12 +1,11 @@
 name = "AdventureCraft"
-author = "Caon"
-version = "0.8.0"
+version = "0.5.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c465331067c1c01b5c399f50b27b59d115a384f264fcee9fbd129c045bc8af2c"
+hash = "4110b767ac6af5a31ee0d29714d34b58429bc2f41fbe29c84b108f524eb1b48a"
 
 [versions]
 minecraft = "1.21.1"

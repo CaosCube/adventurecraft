@@ -1,13 +1,13 @@
-name = "Punchy! - First person animations"
+name = "punchy-3.2c-neoforge-1.21.1"
 filename = "punchy-3.2c-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "531ec97da41bab8212ba3dbae4525bfea9e908be"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e"
 
 [update]
-[update.curseforge]
-file-id = 10142462
-project-id = 1374153
+[update.modrinth]
+mod-id = "8aoMKplv"
+version = "UdhuOSin"

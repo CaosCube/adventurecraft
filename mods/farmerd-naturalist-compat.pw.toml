@@ -1,0 +1,13 @@
+name = "farmerd_naturalist_compat-0.2-1.21.1"
+filename = "farmerd_naturalist_compat-0.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DiY1NKpP/versions/sQgPXj9F/farmerd_naturalist_compat-0.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "8a3f8af8f8d3d91426301e67bc6bfe3c01b261780f54b0f5a9b94e061c3bebc9e14e2aa20c7121db61a57e7bd8cb3b92192b4756c34b31f32b2a55250c15e95d"
+
+[update]
+[update.modrinth]
+mod-id = "DiY1NKpP"
+version = "sQgPXj9F"
