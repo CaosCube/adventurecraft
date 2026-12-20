@@ -1,6 +1,6 @@
 name = "FreshCompats_v1.6"
 filename = "FreshCompats_v1.6.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/nOD7MgEz/versions/EHQK5l1g/FreshCompats_v1.6.zip"

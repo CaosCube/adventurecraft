@@ -1,6 +1,6 @@
 name = "FA+All_Extensions-v1.10.2"
 filename = "FA+All_Extensions-v1.10.2.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/YAVTU8mK/versions/bQvLff4B/FA%2BAll_Extensions-v1.10.2.zip"

@@ -1,6 +1,6 @@
 name = "HyperPunchy-v2.8"
 filename = "HyperPunchy-v2.8.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/NVBMhec4/versions/kZtBCHN5/HyperPunchy-v2.8.zip"
