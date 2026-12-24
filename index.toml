@@ -16,21 +16,6 @@ hash = "35b8dc0ea02d515ce021d6bee98ca1572d0afc55e6ba8af26c734baf7529134c"
 metafile = true
 
 [[files]]
-file = "mods/antarchy.pw.toml"
-hash = "f2f0286457f9fabe6ab27fe662f4de3ca1e8c8585ddf0fba1fe5466d80e70ba7"
-metafile = true
-
-[[files]]
-file = "mods/anthology.pw.toml"
-hash = "6578acf69a5139fbaa2d0a608edd68f3667ca78b1c06b263c1eba7da4660ccb8"
-metafile = true
-
-[[files]]
-file = "mods/antos.pw.toml"
-hash = "5b494a94c7199221f1dcc0edc4aaf06076a0ea41214e43ce0a3ee969c7cb16d1"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -243,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/fruits-delight.pw.toml"
 hash = "c293050bd81b54250029d6226b041dea3c218a19bde32e9b8b6bccd5b00b95d1"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "5cb0fee9ac71abdbf93795aa9383f224916b47fd2d9a92df7be9c31a716a2ac4"
 metafile = true
 
 [[files]]
@@ -573,6 +563,11 @@ metafile = true
 [[files]]
 file = "mods/travelers-titles.pw.toml"
 hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "bb939afff68892f4f61e290e1fb60d1512832980a371d04d116255b6b9a4021c"
 metafile = true
 
 [[files]]
