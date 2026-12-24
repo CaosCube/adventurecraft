@@ -301,6 +301,11 @@ hash = "5a223e140391a5f352ca16924b4336b5625c7f2fbd815029275294a9d75757ec"
 metafile = true
 
 [[files]]
+file = "mods/integrated-api.pw.toml"
+hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
+metafile = true
+
+[[files]]
 file = "mods/jacaranda.pw.toml"
 hash = "4d2b695c1be54205c57ab10a8d35ac77c91cb87c8f10c5f2907330e34ddbbbbf"
 metafile = true
@@ -318,6 +323,11 @@ metafile = true
 [[files]]
 file = "mods/knight-quest.pw.toml"
 hash = "8656ff52f2f69d4da1fff6a203e533616ebb945a23b3d0899acf351994c26a2e"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
