@@ -6,6 +6,11 @@ hash = "2b02594380f31aa857c89d296afb53bec67621b491956be09a54ab6845552e2a"
 metafile = true
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
+metafile = true
+
+[[files]]
 file = "mods/animated-heart.pw.toml"
 hash = "35b8dc0ea02d515ce021d6bee98ca1572d0afc55e6ba8af26c734baf7529134c"
 metafile = true
@@ -518,6 +523,11 @@ metafile = true
 [[files]]
 file = "mods/subtle-effects.pw.toml"
 hash = "abea1aaa824128a43a6c6769e0e006e1fad8ac3b2073a5490f932d9cabe36178"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
