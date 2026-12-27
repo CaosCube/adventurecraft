@@ -56,11 +56,6 @@ hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
 metafile = true
 
 [[files]]
-file = "mods/book-of-dragons.pw.toml"
-hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
-metafile = true
-
-[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
